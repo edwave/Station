@@ -1,27 +1,12 @@
 {
-  "version": "https://jsonfeed.org/version/1",
-  "title": "Radio",
+   "title": "Radio",
   "items": [
-    {
-      "url": "https://radio.5-tv.ru/radio.mp3",
-      "source": "Радио «Петербург»"
-    },
-    {
-      "url": "https://rr-russkoekino.hostingradio.ru/russkoekino96.aacp",
-      "source": "Русское Радио: Русское Кино"
-    },
+  
     {
       "url": "https://orfeyfm.hostingradio.ru:8034/orfeyfm128.mp3",
       "source": "Радио «Орфей»"
     },
-    {
-      "url": "https://hls.volna.top/radio_mp3/118c73b73cc3a8e32d8b53c2dd8f14f0/classic_2026_12_05_18_42_34_150.mp3",
-      "source": "Classic FM"
-    },
-    {
-      "url": "https://radio.garden/api/ara/content/listen/4MBST5RU/channel.mp3?hls=1&1796485667285",
-      "source": "Moskou 101 FM classic"
-    },
+   
     {
       "url": "https://chanson.hostingradio.ru:8041/chanson128.mp3",
       "source": "Радио Шансон"
@@ -29,6 +14,22 @@
     {
       "url": "https://rp.amgradio.ru/ruwave.aacp",
       "source": "Радио Русская Волна"
+    },
+      {
+      "url": "https://radio.5-tv.ru/radio.mp3",
+      "source": "not playing Радио «Петербург»"
+    },
+    {
+      "url": "https://rr-russkoekino.hostingradio.ru/russkoekino96.aacp",
+      "source": "Русское Радио: Русское Кино"
+    },
+     {
+      "url": "https://hls.volna.top/radio_mp3/118c73b73cc3a8e32d8b53c2dd8f14f0/classic_2026_12_05_18_42_34_150.mp3",
+      "source": "Classic FM"
+    },
+    {
+      "url": "https://radio.garden/api/ara/content/listen/4MBST5RU/channel.mp3?hls=1&1796485667285",
+      "source": "Moskou 101 FM classic"
     },
     {
       "url": "https://rusradio.hostingradio.ru/rusradio128.mp3",
